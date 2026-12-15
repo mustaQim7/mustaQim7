@@ -1,14 +1,18 @@
 # Hi, I’m mustaQim7
 
-I’m a **student developer and aspiring technology entrepreneur**. I code on Android using Termux. When I build something, I ask myself one question. Could someone use it comfortably with just a phone?
+I’m teaching myself software development on my Android phone. I use **AI** at every step, from exploring an idea to writing code, debugging it and testing what I’ve built in **Termux**.
 
-## What I’m learning
+As an aspiring tech entrepreneur, I want to build affordable tools that people can use with just a phone.
 
-- **Python and automation** — turning repetitive tasks into small scripts I can test and reuse.
-- **JavaScript** — building web interfaces that feel natural on a small screen.
-- **AI** — exploring how software can turn printed text into searchable text across languages.
-- **Cybersecurity** — practising defensive security in controlled labs and learning to protect user data.
+## What I’m exploring
+
+- **Python and automation** — writing small scripts to save time on repetitive tasks.
+- **JavaScript** — designing web interfaces that work well on small screens.
+- **AI and text recognition** — making printed text searchable across languages.
+- **Cybersecurity** — learning how to protect user data through practice in controlled labs.
 
 ## How I learn
 
-I study open-source projects, try out one idea at a time in Termux, and check what happens when things go wrong. My goal is to turn everyday problems into affordable tools people can use on the devices they already own.
+I read open-source code, ask AI to explain unfamiliar parts, then change one thing and test what happens. My goal is to understand the code well enough to explain it in my own words.
+
+> Allah ke siva kisi se ummid nahi
